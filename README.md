@@ -1,5 +1,7 @@
 # Cashome — Presupuesto Familiar
 
+[![Ver Demo en vivo](https://img.shields.io/badge/Ver_Demo_en_vivo-0f766e?style=for-the-badge&logo=githubpages&logoColor=white)](https://jviera.github.io/cashome/)
+
 **Cashome** es una aplicación web progresiva (PWA) **100 % local** para calcular y planificar el presupuesto familiar. Permite administrar tu flujo de caja en **pesos mexicanos (`MXN`)** y **dólares americanos (`USD`)**, ajustar los porcentajes destinados a **gastos fijos**, **gastos variables** y **ahorro**, y visualizar todo de forma **quincenal**, **mensual** o **anual**.
 
 Todos los datos se guardan exclusivamente en tu navegador (`localStorage`), sin necesidad de cuentas, servidores ni envío de información financiera a terceros.
