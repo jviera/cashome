@@ -65,7 +65,7 @@ export function SettingsModal({ open, onClose }: SettingsModalProps) {
   const handleReset = () => {
     resetDefaults();
     setRateDraft(String(useBudgetStore.getState().exchangeRate));
-    setFeedback({ type: 'ok', text: 'Se restauraron los datos de ejemplo.' });
+    setFeedback({ type: 'ok', text: 'Se reiniciaron los conceptos iniciales con montos en cero.' });
   };
 
   return (
@@ -158,7 +158,7 @@ export function SettingsModal({ open, onClose }: SettingsModalProps) {
             className="inline-flex w-full items-center justify-center gap-1.5 rounded-lg border border-rose-200 px-3 py-2 text-xs font-semibold text-rose-700 transition hover:bg-rose-50 dark:border-rose-900/60 dark:text-rose-400 dark:hover:bg-rose-950/30"
           >
             <RotateCcw className="h-4 w-4" />
-            Restaurar datos de ejemplo
+            Restaurar plantilla inicial en cero
           </button>
         </div>
 

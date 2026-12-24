@@ -85,7 +85,7 @@ Todos los datos se guardan exclusivamente en tu navegador (`localStorage`), sin 
    - Las gráficas comparan tu distribución y proyectan el presupuesto por quincena, mes y año.
 6. **Respalda tus datos:** en **Configuración** puedes **Exportar** un archivo `.json` con tu presupuesto e **Importar** un respaldo en cualquier otro dispositivo o navegador.
 
-> **Nota sobre los datos iniciales:** la primera vez que abres la app se cargan partidas de ejemplo en las cuatro pestañas para mostrar cómo funciona el cálculo. Si modificas solo tus ingresos, recuerda editar o eliminar también los gastos y ahorros de ejemplo en sus respectivas pestañas.
+> **Nota sobre los conceptos iniciales:** la primera vez que abres la app se carga una plantilla con los conceptos más comunes de una familia mexicana, todos con monto en **\$0**, lista para que cada persona llene sus propios valores o elimine los que no necesite.
 
 ---
 
